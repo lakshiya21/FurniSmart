@@ -16,7 +16,7 @@ Order Management
 Admin Dashboard
 Stock Management
 
-#Project Purpose
+# Project Purpose
 To provide users with an easy and convenient online furniture shopping experience.
 
 # Project Developed By :B. Lakshiya
